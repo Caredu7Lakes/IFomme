@@ -43,6 +43,16 @@ O modo demonstração não deve ser usado como ambiente de produção. Para oper
 
 O CI vai rodar npm ci + npm run build a cada PR, travando qualquer código que não compile. Começamos só com o build (o projeto ainda não tem ESLint configurado — lint fica como incremento depois, pra não quebrar o CI de cara).
 
+# Registro Individual
+
+- Carlos Eduardo dos Santos Filho
+- Tech Lead
+- Como adicionar um link público vercel ao meu repositório do github ?
+- Meu objetivo foi esclarecer dúvidas acerca do deploy, IA utilizada Gemini 4 Hydrogen/Auto
+- Não me deparei com erros da IA nesse projeto, mesmo após checar as informações e as fontes citadas por ela.
+- Acredito que todos os módulos tiveram sua contribuição, os módulos são como os blocos de uma parede.
+- Defniria um PO diretamente, deixaria essa escolha para o grupo que assim desejasse, caso contrário definiria uma pessoa para a função.
+
 ## Pendências e melhorias futuras
 
 - Implementar a política RLS de `INSERT` na tabela `restaurants`, permitindo o cadastro seguro de novos restaurantes.
