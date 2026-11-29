@@ -53,6 +53,29 @@ O CI vai rodar npm ci + npm run build a cada PR, travando qualquer código que n
 - Acredito que todos os módulos tiveram sua contribuição, os módulos são como os blocos de uma parede.
 - Defniria um PO diretamente, deixaria essa escolha para o grupo que assim desejasse, caso contrário definiria uma pessoa para a função.
 
+- # Registro Individual 
+-  Alessandra Santana
+-  UX/UI
+
+- Papel e entregas
+ Atuei como UX/UI Designer, realizando análise da interface, testes manuais de navegação e funcionalidades e documentação dos pontos positivos da aplicação iFoome.
+
+ - Prompt utilizado
+"Analise a interface de um aplicativo de delivery considerando usabilidade, organização visual, navegação e experiência do usuário."
+
+ - Objetivo do prompt
+Apoiar a avaliação da experiência do usuário e organizar os aspectos observados durante os testes.
+
+
+
+
+## 📊 Apresentação do Projeto
+
+Confira os slides de apresentação do **iFoome Delivery – Squad 5**, com a visão geral da solução, sua proposta e as funcionalidades desenvolvidas durante o desafio.
+
+🔗 [Acessar os slides de apresentação do iFoome](https://docs.google.com/presentation/d/1b_7jGkGy1A159ygpD0_gu0hfvyIvHc_riKGTyJ13eRU/edit?slide=id.p1#slide=id.p1)
+
+
 ## Pendências e melhorias futuras
 
 - Implementar a política RLS de `INSERT` na tabela `restaurants`, permitindo o cadastro seguro de novos restaurantes.
