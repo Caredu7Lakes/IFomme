@@ -66,6 +66,18 @@ O CI vai rodar npm ci + npm run build a cada PR, travando qualquer código que n
  - Objetivo do prompt
 Apoiar a avaliação da experiência do usuário e organizar os aspectos observados durante os testes.
 
+# Registro Individual 
+- Felipe Ferreira de Andrade
+
+- **1. Qual foi o seu papel e o que você entregou?** Atuei como AI Builder, contribuindo com a criação e o refinamento de prompts para apoiar o desenvolvimento do iFoome e melhorar suas funcionalidades.
+
+- **2. Cole um prompt que você escreveu e explique o objetivo.** Atualize o código do projeto iFoome para que a lista de pedidos no painel administrativo seja atualizada automaticamente. Quando um cliente realizar um novo pedido pela página pública do restaurante, ele deverá aparecer automaticamente na aba de pedidos do painel administrativo, sem que seja necessário recarregar a página. Implemente essa melhoria preservando as funcionalidades existentes e a organização atual do projeto.
+
+- **3. Descreva um erro da IA que você encontrou e como resolveu.** Identifiquei que os novos pedidos não apareciam automaticamente no painel. Resolvi o problema criando um prompt específico para solicitar essa melhoria.
+
+- **4. Qual módulo do curso mais ajudou ou fez falta neste projeto?** Módulo 4 — IA Aplicada ao Desenvolvimento e Vibe Coding foi importante para orientar a IA e obter melhorias mais específicas no projeto.
+
+- **5. O que você faria diferente no Projeto Final?** Gostei do projeto desenvolvido e da experiência em equipe.
 
 
 
