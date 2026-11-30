@@ -66,7 +66,15 @@ O CI vai rodar npm ci + npm run build a cada PR, travando qualquer código que n
  - Objetivo do prompt
 Apoiar a avaliação da experiência do usuário e organizar os aspectos observados durante os testes.
 
+## Registro Individual
 
+- **Thiago Simas**
+- **QA / Privacy**
+- **Pergunta:** Como testar as funcionalidades do MVP, identificar falhas e riscos de privacidade e registrar os resultados sem modificar o projeto?
+- **Objetivo e uso da IA:** Usei IA como apoio para estruturar os testes e documentar os resultados. Verifiquei as evidências no modo de demonstração e no código. O build passou; testei login, pedidos, cardápio, carrinho e checkout.
+- **Erros ou divergências:** Não identifiquei divergências nas evidências registradas. Os testes apontaram possíveis problemas no acesso público com RLS, diferença de validação entre demonstração e banco e permanência de dados pessoais no `localStorage`. A integração Supabase não foi testada por falta de configuração.
+- **Contribuição dos módulos:** Acredito que todos os módulos contribuem para a qualidade do produto. QA e Privacy ajudam a verificar como essas partes funcionam em conjunto e a identificar riscos antes da entrega.
+- **Definição de Product Owner:** Definiria o PO em conjunto com o grupo, considerando interesse e disponibilidade. Se não houver voluntário, o grupo pode indicar uma pessoa para assumir essa responsabilidade.
 
 
 ## 📊 Apresentação do Projeto
