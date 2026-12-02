@@ -181,7 +181,42 @@ Código mais organizado, padronizado e legível, facilitando futuras análises e
 
 ---
 
-## 3. Organização da documentação dos prompts
+## 3. Implementação da atualização automática da lista de pedidos
+
+Objetivo: Melhorar a experiência do painel administrativo, permitindo que novos pedidos apareçam automaticamente na lista, sem que o proprietário precise atualizar ou recarregar manualmente a página.
+
+Prompt utilizado – Registro da solicitação
+
+Atualize o código do projeto iFoome para que a lista de pedidos
+no painel administrativo seja atualizada automaticamente.
+
+Quando um cliente realizar um novo pedido pela página pública
+do restaurante, ele deverá aparecer automaticamente na aba de
+pedidos do painel administrativo, sem que seja necessário
+recarregar a página.
+
+Implemente essa melhoria preservando as funcionalidades
+existentes e a organização atual do projeto.
+
+Resultado obtido
+
+Foi realizada uma atualização no código para permitir que a lista de pedidos seja atualizada automaticamente no painel administrativo.
+
+Arquivo envolvido:
+
+src/App.jsx
+
+Resultado esperado
+
+Exibir novos pedidos no painel sem recarregar a página manualmente.
+
+Melhorar o acompanhamento dos pedidos pelo proprietário.
+
+Preservar as funcionalidades existentes.
+
+Tornar a experiência de gerenciamento mais dinâmica.
+
+## 4. Organização da documentação dos prompts
 
 **Objetivo:** Centralizar e estruturar o histórico de interações com a IA em um documento Markdown, permitindo registrar as instruções utilizadas e os resultados obtidos durante a atuação como AI Builder.
 
@@ -203,18 +238,6 @@ das instruções realizadas durante o processo.
 - Registro dos objetivos de cada instrução.
 - Documentação dos resultados gerados pela IA.
 - Facilidade para consultar e acompanhar o processo de construção dos prompts.
-
----
-
-## 4. Resumo das atividades como AI Builder
-
-| Etapa | Atividade | Resultado |
-|---|---|---|
-| 1 | Análise da descrição inicial do desafio | Identificação das necessidades do MVP |
-| 2 | Elaboração do prompt mestre | Requisitos estruturados para geração da aplicação |
-| 3 | Definição da tecnologia | Instrução para utilização de React |
-| 4 | Refinamento das instruções à IA | Organização e formatação do código gerado |
-| 5 | Documentação dos prompts | Registro das interações em Markdown |
 
 ---
 
